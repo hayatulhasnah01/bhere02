@@ -67,7 +67,7 @@ Selamat datang di aplikasi B'Here.
 Klik tombol di bawah untuk membuka aplikasi.
 </p>
 
-<button onclick="window.location.href='https://bit.ly/BHeregen1'">
+<button onclick="window.location.href='https://bidan-disini.ai.studio/'">
 
 Mulai Sekarang
 
